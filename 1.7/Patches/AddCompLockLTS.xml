@@ -3,6 +3,7 @@
     <Operation Class="PatchOperationFindMod">
         <mods>
             <li>[LTS]Furnishing</li>
+            <li>[LTS]Furnishing 1.7</li>
         </mods>
         <match Class="PatchOperationConditional">
             <xpath>/Defs/ThingDef[@Name = "LTS_DoorBase"]/comps</xpath>
