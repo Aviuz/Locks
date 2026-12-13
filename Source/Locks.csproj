@@ -76,6 +76,9 @@
         <Content Include="..\1.7\Patches\AddCompLockSoS2.xml">
             <Link>Patches\AddCompLockSoS2.xml</Link>
         </Content>
+		<Content Include="..\1.7\Patches\AddCompLockLTS.xml">
+            <Link>Patches\AddCompLockLTS.xml</Link>
+        </Content>
         <Content Include="..\1.7\Patches\AddInspectTab.xml">
             <Link>Patches\AddInspectTab.xml</Link>
         </Content>
